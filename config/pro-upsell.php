@@ -35,8 +35,8 @@ return [
             'pl' => ['title' => 'Odznaki obrazkowe', 'desc' => 'Karta produktu Badges: URL obrazu (PNG/SVG), logo certyfikatu lub marki, 24 px wysokości na listach i stronie produktu.'],
         ],
         [
-            'en' => ['title' => 'A/B label sets', 'desc' => 'Marks > Settings: competing label variants rotated across visitors with impression counts in admin.'],
-            'pl' => ['title' => 'Testy A/B etykiet', 'desc' => 'Marks > Settings: konkurujące warianty etykiet rotowane między odwiedzającymi z licznikiem wyświetleń w panelu.'],
+            'en' => ['title' => 'A/B label sets', 'desc' => 'Marks > Settings: each visitor gets one of the competing label variants for 30 days, and the admin counts one impression per visitor per browser session.'],
+            'pl' => ['title' => 'Testy A/B etykiet', 'desc' => 'Marks > Settings: każdy odwiedzający dostaje jeden z konkurujących wariantów etykiety na 30 dni, a panel liczy jedno wyświetlenie na odwiedzającego w sesji.'],
         ],
     ],
 ];
