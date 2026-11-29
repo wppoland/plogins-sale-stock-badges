@@ -23,20 +23,20 @@ return [
     ],
     'features'   => [
         [
-            'en' => ['title' => 'Scheduled campaign badges', 'desc' => 'Marks > Scheduled Badges: label, background and text colours, optional start/end window and targeting by product, category or tag. Empty schedule = always on; empty targets = store-wide.'],
-            'pl' => ['title' => 'Odznaki kampanijne', 'desc' => 'Marks > Scheduled Badges: etykieta, kolory tła i tekstu, opcjonalne okno start/koniec oraz targetowanie po produkcie, kategorii lub tagu. Puste okno = zawsze aktywne; puste targety = cały sklep.'],
+            'en' => ['title' => 'Scheduled campaign badges', 'desc' => 'Sale & Stock Badges > Scheduled Badges: label, background and text colours, optional start/end window and targeting by product, category or tag. No dates means always on; no targets means store-wide.'],
+            'pl' => ['title' => 'Odznaki kampanijne', 'desc' => '"Sale & Stock Badges > Scheduled Badges": etykieta, kolory tła i tekstu, opcjonalny okres od-do oraz wybór produktów, kategorii lub znaczników. Bez dat odznaka działa zawsze, bez wyboru obejmuje cały sklep.'],
         ],
         [
-            'en' => ['title' => 'Conditional rules', 'desc' => 'Marks > Settings: store-wide rules by category, price threshold or low stock, label and colour style on matching products.'],
-            'pl' => ['title' => 'Reguły warunkowe', 'desc' => 'Marks > Settings: reguły sklepowe po kategorii, progu ceny lub niskim stanie magazynowym, etykieta i styl koloru na pasujących produktach.'],
+            'en' => ['title' => 'Conditional rules', 'desc' => 'Sale & Stock Badges screen: store-wide rules by category, price threshold or low stock, label and colour style on matching products.'],
+            'pl' => ['title' => 'Reguły warunkowe', 'desc' => 'Ekran "Sale & Stock Badges": reguły dla całego sklepu według kategorii, progu ceny lub niskiego stanu magazynowego, z etykietą i stylem koloru na pasujących produktach.'],
         ],
         [
             'en' => ['title' => 'Image badges', 'desc' => 'Product editor Badges tab: image URL (PNG/SVG), certification or brand logo at 24px height on listings and product pages.'],
-            'pl' => ['title' => 'Odznaki obrazkowe', 'desc' => 'Karta produktu Badges: URL obrazu (PNG/SVG), logo certyfikatu lub marki, 24 px wysokości na listach i stronie produktu.'],
+            'pl' => ['title' => 'Odznaki obrazkowe', 'desc' => 'Zakładka "Badges" w edycji produktu: URL obrazu (PNG/SVG), logo certyfikatu lub marki, 24 px wysokości na listach i stronie produktu.'],
         ],
         [
-            'en' => ['title' => 'A/B label sets', 'desc' => 'Marks > Settings: each visitor gets one of the competing label variants for 30 days, and the admin counts one impression per visitor per browser session.'],
-            'pl' => ['title' => 'Testy A/B etykiet', 'desc' => 'Marks > Settings: każdy odwiedzający dostaje jeden z konkurujących wariantów etykiety na 30 dni, a panel liczy jedno wyświetlenie na odwiedzającego w sesji.'],
+            'en' => ['title' => 'A/B label sets', 'desc' => 'Sale & Stock Badges screen: each visitor gets one of the competing label variants for 30 days, and the admin counts one impression per visitor per browser session.'],
+            'pl' => ['title' => 'Testy A/B etykiet', 'desc' => 'Ekran "Sale & Stock Badges": każdy odwiedzający dostaje jeden z konkurujących wariantów etykiety na 30 dni, a panel liczy jedno wyświetlenie na odwiedzającego w sesji.'],
         ],
     ],
 ];
