@@ -17,10 +17,6 @@ return [
     'sellable'   => true,
     'price_from' => 19,
     'currency'   => 'EUR',
-    'lead'       => [
-        'en' => 'All PRO roadmap features ship in the current release.',
-        'pl' => 'Wszystkie funkcje PRO z roadmapy są dostępne w bieżącym wydaniu.',
-    ],
     'features'   => [
         [
             'en' => ['title' => 'Scheduled campaign badges', 'desc' => 'Sale & Stock Badges > Scheduled Badges: label, background and text colours, optional start/end window and targeting by product, category or tag. No dates means always on; no targets means store-wide.'],
