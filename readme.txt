@@ -1,6 +1,6 @@
 === Marks - Sale & Stock Badges for WooCommerce ===
 Contributors: motylanogha
-Tags: woocommerce, product badges, sale badge, new badge, low stock
+Tags: product badges, product labels, woocommerce badges, woocommerce labels, sale badge
 Requires at least: 6.5
 Tested up to: 7.2
 Requires PHP: 8.1
