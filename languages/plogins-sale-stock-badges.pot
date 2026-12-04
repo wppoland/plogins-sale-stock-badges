@@ -9,7 +9,7 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-10-23T19:46:03+00:00\n"
+"POT-Creation-Date: 2026-12-04T13:47:09+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: plogins-sale-stock-badges\n"
@@ -500,4 +500,10 @@ msgstr ""
 
 #: src/Elementor/MarksBadgesWidget.php:89
 msgid "Leave 0 to use the current product on a product page."
+msgstr ""
+
+#. translators: %s: link to the privacy notice
+#: src/Admin/Settings.php:774
+#, php-format
+msgid "What this plugin stores and sends is described at %s."
 msgstr ""

@@ -6,7 +6,7 @@ msgstr ""
 "Stable (latest release)\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/plogins-sale-"
 "stock-badges\n"
-"POT-Creation-Date: 2026-10-23T19:46:03+00:00\n"
+"POT-Creation-Date: 2026-12-04T13:47:09+00:00\n"
 "PO-Revision-Date: 2026-07-19 15:33:49+0000\n"
 "Language: pl\n"
 "MIME-Version: 1.0\n"
@@ -650,6 +650,12 @@ msgstr "ID produktu"
 #: src/Elementor/MarksBadgesWidget.php:89
 msgid "Leave 0 to use the current product on a product page."
 msgstr "Zostaw 0, aby użyć bieżącego produktu na stronie produktu."
+
+#. translators: %s: link to the privacy notice
+#: src/Admin/Settings.php:774
+#, php-format
+msgid "What this plugin stores and sends is described at %s."
+msgstr ""
 
 #~ msgid "Wkrótce"
 #~ msgstr "Wkrótce"
