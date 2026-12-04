@@ -139,6 +139,12 @@ The plugin stores its configuration in two WordPress options (`marks_settings` a
 
 Sale & Stock Badges is fully translatable and ships the `plogins-sale-stock-badges.pot` template. Translations are delivered by WordPress.org language packs from translate.wordpress.org, which is where Polish, German and Spanish are being contributed; the package itself carries no compiled translation files.
 
+== Privacy ==
+
+Marks stores its settings in your WordPress database and reads optional per-product badge meta; it stores no visitor data, sets no cookies and sends no data off-site.
+
+Full details: [plogins.com/plogins-sale-stock-badges/privacy/](https://plogins.com/plogins-sale-stock-badges/privacy/)
+
 == Changelog ==
 
 = 1.1.12 =
