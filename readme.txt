@@ -4,7 +4,7 @@ Tags: product badges, product labels, woocommerce badges, woocommerce labels, sa
 Requires at least: 6.5
 Tested up to: 7.2
 Requires PHP: 8.1
-Stable tag: 1.1.12
+Stable tag: 1.1.13
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -141,11 +141,14 @@ Sale & Stock Badges is fully translatable and ships the `plogins-sale-stock-badg
 
 == Privacy ==
 
-Marks stores its settings in your WordPress database and reads optional per-product badge meta; it stores no visitor data, sets no cookies and sends no data off-site.
+Marks stores its settings in your WordPress database and reads optional per-product badge meta; it stores no visitor data, sets no cookies and sends no data off-site. When an admin dismisses the PRO notice, the plugin stores that choice as the `marks_pro_banner_dismissed` user meta; deleting the plugin removes it together with the plugin options. The per-product badge meta (`_marks_manual_text`, `_marks_manual_style`, `_marks_secondary_text`) is your own store content and stays in the database. The free plugin only reads it; you set it by hand, or with the PRO product box.
 
 Full details: [plogins.com/plogins-sale-stock-badges/privacy/](https://plogins.com/plogins-sale-stock-badges/privacy/)
 
 == Changelog ==
+
+= 1.1.13 =
+* Fixed: the readme and privacy notes now list the PRO notice dismissal stored per user (removed when the plugin is deleted) and say the per-product badge meta stays in the database.
 
 = 1.1.12 =
 * Removed an unused field from the PRO notice config that still carried old release wording.
